@@ -11,7 +11,7 @@ By default, the minima theme trawls through all "pages" and puts them into the n
 ```
 These two statements control which files get added to the navbar in header.html. What's happening is as follows:
 - default_paths equals a list of all .md files in the root directory
-- if site.header_pages is empty, use default_paths instead to generate the navbar
+- if site.header_pages doesn't exist, use default_paths instead to generate the navbar
 
 # Explicit Declaration of Navigation Pages
 Go into your config.yml and create a new variable
