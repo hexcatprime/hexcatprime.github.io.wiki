@@ -1,4 +1,9 @@
 Welcome to the hexcatprime.github.io wiki!
+```bash
+#run the following to host the site locally and update on file changes
+bundle exec serve jekyll --incremental
+```
+
 ### Useful links
 - [Github Pages][github]
 - [Domain redirect][dns]
