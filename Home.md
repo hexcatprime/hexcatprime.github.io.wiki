@@ -1,11 +1,11 @@
 Welcome to the hexcatprime.github.io wiki!
 ### Useful links
-- [Github Pages](github)
-- [Domain redirect](dns)
-- [Jekyll](jekyll)
-- [Jekyll Themes](themes)
-- [Kramdown syntax](kramdown)
-- [Liquid syntax](liquid)
+- [Github Pages][github]
+- [Domain redirect][dns]
+- [Jekyll][jekyll]
+- [Jekyll Themes][themes]
+- [Kramdown syntax][kramdown]
+- [Liquid syntax][liquid]
 
 > [!CAUTION]
 > SCSS variables do not seem to work with @media queries. I encountered this when implementing dark mode with @media (prefers-color-scheme: dark). I had to switch back to CSS variables and then encountered some dependency issues, as the SCSS variables were referenced elsewhere and utilized methods not applicable to CSS color variables.
