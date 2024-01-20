@@ -17,7 +17,7 @@ These don't work in Jekyll, but look nice in github wikis.
 > Negative potential consequences of an action.
 
 ## Link Tidiness
-Most people learn how to link markdown using the inline syntax `[text](/url)`, which is fine, but it may impair legibility when reading the document in plaintext. You can instead use link references which are declared inline like this: `[text](variable)`. That variable then points to another portion of the markdown. By convention, I place all my links at the end of the document, `[variable]: /url`.
+Most people learn how to link markdown using the inline syntax `[text](/url)`, which is fine, but it may impair legibility when reading the document in plaintext. You can instead use link references which are declared inline like this: `[text][variable]`. That variable then points to another portion of the markdown. By convention, I place all my links at the end of the document, `[variable]: /url`.
 
 Images are created with similar inline syntax `![](url)` and can also use the reference type syntax. Image dimensions can also be constrained in the markdown without any exterior css tooling. simply append `![](url){:width="300px"}` to the end of the image to alter it. Maybe all css properties apply to this concept?
 
