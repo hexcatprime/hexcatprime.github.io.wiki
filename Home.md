@@ -1,8 +1,9 @@
 Welcome to the hexcatprime.github.io wiki!
 ```bash
 #run the following to host the site locally and update on file changes
-bundle exec serve jekyll --incremental
+bundle exec jekyll serve --incremental
 ```
+[localhost][localhost]
 
 ### Useful links
 - [Github Pages][github]
@@ -21,3 +22,4 @@ bundle exec serve jekyll --incremental
 [themes]:https://jekyllrb.com/docs/themes/
 [kramdown]:https://kramdown.gettalong.org/syntax.html#headers
 [liquid]:https://shopify.github.io/liquid/basics/introduction/
+[localhost]: http://localhost:4000/
