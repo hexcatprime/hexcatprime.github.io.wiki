@@ -3,7 +3,7 @@ Welcome to the hexcatprime.github.io wiki!
 #run the following to host the site locally and update on file changes
 bundle exec jekyll serve --incremental
 ```
-    [localhost][localhost]
+[localhost][localhost]
 
 ### Useful links
 - [Github Pages][github]
