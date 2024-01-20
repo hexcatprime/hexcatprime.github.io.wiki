@@ -22,7 +22,7 @@ Most people learn how to link markdown using the inline syntax `[text](/url)`, w
 Images are created with similar inline syntax `![](url)` and can also use the reference type syntax. Image dimensions can also be constrained in the markdown without any exterior css tooling. simply append `![](url){:width="300px"}` to the end of the image to alter it. Maybe all css properties apply to this concept?
 
 ## VS Code Extension
-Markdown All in One ([MAO](ext)) has some cool features, I use the list syntax and table formatter commands the most. Installation of the extension also comes with code completion hints.
+Markdown All in One ([MAO][ext]) has some cool features, I use the list syntax and table formatter commands the most. Installation of the extension also comes with code completion hints.
 
 While on the topic of VS Code, you can preview the marked down text by hitting `Ctrl+K` then `v`, which opens a preview window to the side.
 
@@ -54,7 +54,7 @@ While on the topic of VS Code, you can preview the marked down text by hitting `
 }
 ```
 
-You can get pretty quick with this. When making a new markdown file I hit `Ctrl+n` (new file) `Ctrl+k` + `m` (choose language - markdown) `Ctrl+s` (save as). Saving and naming in this step may not be important if you don't care to keep the filename in the frontmatter. It is automatically generated and I'd prefer not to have to change it from Untitled-1.md every time I run this snippet on a new file. You can read more about snippets [here](snip).
+You can get pretty quick with this. When making a new markdown file I hit `Ctrl+n` (new file) `Ctrl+k` + `m` (choose language - markdown) `Ctrl+s` (save as). Saving and naming in this step may not be important if you don't care to keep the filename in the frontmatter. It is automatically generated and I'd prefer not to have to change it from Untitled-1.md every time I run this snippet on a new file. You can read more about snippets [here][snip].
 
 [snip]: [`Ctrl+Space`](https://code.visualstudio.com/docs/editor/userdefinedsnippets#_create-your-own-snippets)
 [ext]: https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one
