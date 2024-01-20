@@ -11,6 +11,6 @@
     {%- endif -%}
 {%- endfor -%}
 ```
-This augments the existing part of the navbar generation by introducing an if statement. It compares the nav element link url we're building to the page url we are currently on. I realize I'm revisiting the topic of my first blogpost [here](here).
+This augments the existing part of the navbar generation by introducing an if statement. It compares the nav element link url we're building to the page url we are currently on. I realize I'm revisiting the topic of my first blogpost [here][here].
 
 [here]: https://www.hexcat.net/tech/2023/12/26/pilot.html
