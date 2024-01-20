@@ -56,5 +56,5 @@ While on the topic of VS Code, you can preview the marked down text by hitting `
 
 You can get pretty quick with this. When making a new markdown file I hit `Ctrl+n` (new file) `Ctrl+k` + `m` (choose language - markdown) `Ctrl+s` (save as). Saving and naming in this step may not be important if you don't care to keep the filename in the frontmatter. It is automatically generated and I'd prefer not to have to change it from Untitled-1.md every time I run this snippet on a new file. You can read more about snippets [here][snip].
 
-[snip]: [`Ctrl+Space`](https://code.visualstudio.com/docs/editor/userdefinedsnippets#_create-your-own-snippets)
+[snip]: (https://code.visualstudio.com/docs/editor/userdefinedsnippets#_create-your-own-snippets)
 [ext]: https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one
