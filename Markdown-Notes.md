@@ -16,6 +16,23 @@ These don't work in Jekyll, but look nice in github wikis.
 > [!CAUTION]
 > Negative potential consequences of an action.
 
+```markdown
+> [!NOTE]  
+> Highlights information that users should take into account, even when skimming.
+
+> [!TIP]
+> Optional information to help a user be more successful.
+
+> [!IMPORTANT]  
+> Crucial information necessary for users to succeed.
+
+> [!WARNING]  
+> Critical content demanding immediate user attention due to potential risks.
+
+> [!CAUTION]
+> Negative potential consequences of an action.
+```
+
 ## Link Tidiness
 Most people learn how to link markdown using the inline syntax `[text](/url)`, which is fine, but it may impair legibility when reading the document in plaintext. You can instead use link references which are declared inline like this: `[text][variable]`. That variable then points to another portion of the markdown. By convention, I place all my links at the end of the document, `[variable]: /url`.
 
