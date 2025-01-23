@@ -15,7 +15,7 @@ These two statements control which files get added to the navbar in header.html.
 
 # Explicit Declaration of Navigation Pages
 Go into your config.yml and create a new variable
-**config.yml**
+**header_files**
 ```yaml
 header_files:
   - projects.md
