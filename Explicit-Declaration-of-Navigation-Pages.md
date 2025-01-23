@@ -1,5 +1,5 @@
 # Out of the Box Behavior
-By default, the minima theme trawls through all "pages" and puts them into the navbar. This may be undesirable depending on your desired layout.
+By default, the minima theme trawls through all "pages" and puts them into the navbar. This may be undesirable depending on your layout.
 
 > [!WARNING] 
 > The markdown files draw from a configured _layout in their frontmatter. One _layout is titled "page", do not confuse this with the liquid variable *site.pages*, they share no association.
